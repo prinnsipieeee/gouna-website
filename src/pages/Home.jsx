@@ -13,6 +13,16 @@ import project4Img from '../assets/project-4.png';
 import careerMainImg from '../assets/m2.png';
 import careerSubImg from '../assets/t5.jpg';
 
+import partner1 from '../assets/c-1.png';
+import partner2 from '../assets/c-2.png';
+import partner3 from '../assets/c-3.png';
+import partner4 from '../assets/c-4.png';
+import partner5 from '../assets/c-5.png';
+import partner6 from '../assets/c-6.png';
+import partner7 from '../assets/c-7.png';
+import partner8 from '../assets/c-8.png';
+import partner9 from '../assets/c-9.png';
+
 export default function Home() {
     return (
         <div className="flex flex-col min-h-screen">
@@ -211,7 +221,7 @@ export default function Home() {
                                 Comprehensive marine engineering, offshore maintenance, and logistical support ensuring optimal maritime operations.
                             </p>
 
-                            <Link className="inline-flex items-center text-sm font-bold text-slate-900 group:hover-text-orange-600 uppercase tracking-widest transition-colors">
+                            <Link to="/services/marine" className="inline-flex items-center text-sm font-bold text-slate-900 group:hover-text-orange-600 uppercase tracking-widest transition-colors">
                                 Read More
                                 <svg className="w-5 h-5 ml-2 transform group-hover:translate-x-2 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
                             </Link>
@@ -533,42 +543,86 @@ export default function Home() {
             </div>
         </section>
 
-            {/* Contact Snippet Section*/}
-            <section className="py-24 bg-slate-950 relative overflow-hidden flex items-center justify-center min-h-125">
-                <div className="absolute inset-0 pointer-events-none">
-                <div className="absolute -top-32 -left-32 w-96 h-96 bg-orange-600 rounded-full mix-blend-screen blur-3xl opacity-20 animate-pulse"></div>
-                <div className="absolute -bottom-32 -right-32 w-96 h-96 bg-slate-500 rounded-full mix-blend-screen blur-3xl opacity-20"></div>
-                
-                <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl h-64 bg-orange-500 rounded-full mix-blend-screen blur-3xl opacity-10"></div>
-                </div>
+        {/* Partners Logo */}
+        <section className="py-16 bg-white border-y border-slate-100 overflow-hidden">
+            <div className="max-w-7xl mx-auto px-6 mb-10 text-center">
+            <h3 className="text-sm font-bold text-slate-400 uppercase tracking-widest">
+                Trusted by Industry Leaders
+            </h3>
+            </div>
 
-                <div className="max-w-4xl mx-auto px-6 relative z-10 text-center">
-                
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.6 }}
-                >
-                    <div className="w-16 h-16 mx-auto mb-8 bg-orange-500 rounded-sm flex items-center justify-center shadow-lg shadow-orange-500/20">
-                    <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            <div className="flex w-full overflow-hidden relative">
+            
+            <div className="absolute top-0 left-0 w-32 h-full bg-linear-to-r from-white to-transparent z-10 pointer-events-none"></div>
+            <div className="absolute top-0 right-0 w-32 h-full bg-linear-to-l from-white to-transparent z-10 pointer-events-none"></div>
+            <motion.div
+                className="flex items-center w-max"
+                animate={{ x: ["0%", "-50%"] }}
+                transition={{ repeat: Infinity, ease: "linear", duration: 15 }}
+            >
+                <div className="flex items-center gap-16 md:gap-32 px-8 md:px-16">
+              
+              {/* --- SET 1: Original 9 Logos --- */}
+              <img src={partner1} alt="Partner 1" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner2} alt="Partner 2" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner3} alt="Partner 3" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner4} alt="Partner 4" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner5} alt="Partner 5" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner6} alt="Partner 6" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner7} alt="Partner 7" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner8} alt="Partner 8" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner9} alt="Partner 9" className="h-16 w-auto object-contain shrink-0" />
+
+              {/* --- SET 2: Duplicate 9 Logos --- */}
+              <img src={partner1} alt="Partner 1" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner2} alt="Partner 2" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner3} alt="Partner 3" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner4} alt="Partner 4" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner5} alt="Partner 5" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner6} alt="Partner 6" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner7} alt="Partner 7" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner8} alt="Partner 8" className="h-16 w-auto object-contain shrink-0" />
+              <img src={partner9} alt="Partner 9" className="h-16 w-auto object-contain shrink-0" />
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+        {/* Contact Snippet Section*/}
+            <section className="py-24 bg-slate-950 relative overflow-hidden flex items-center justify-center min-h-125">
+                    <div className="absolute inset-0 pointer-events-none">
+                    <div className="absolute -top-32 -left-32 w-96 h-96 bg-orange-600 rounded-full mix-blend-screen blur-3xl opacity-20 animate-pulse"></div>
+                    <div className="absolute -bottom-32 -right-32 w-96 h-96 bg-slate-500 rounded-full mix-blend-screen blur-3xl opacity-20"></div>
+                    
+                    <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl h-64 bg-orange-500 rounded-full mix-blend-screen blur-3xl opacity-10"></div>
                     </div>
 
-                    <h2 className="text-3xl md:text-5xl font-black text-white mb-6 tracking-tight">
-                    Ready to Start Your Next Project?
-                    </h2>
+                    <div className="max-w-4xl mx-auto px-6 relative z-10 text-center">
                     
-                    <p className="text-slate-400 text-lg mb-10 max-w-2xl mx-auto font-light leading-relaxed">
-                    Partner with Gouna Company Limited for world-class industrial engineering, marine services, and construction solutions. Let's build the future together.
-                    </p>
-                    
-                    <Link to="/contact" className="inline-block bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-10 text-sm uppercase tracking-widest transition-all duration-300 shadow-xl hover:shadow-orange-500/40 hover:-translate-y-1">
-                    Get in Touch Today
-                    </Link>
-                </motion.div>
+                    <motion.div
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.6 }}
+                    >
+                        <div className="w-16 h-16 mx-auto mb-8 bg-orange-500 rounded-sm flex items-center justify-center shadow-lg shadow-orange-500/20">
+                        <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
 
+                        <h2 className="text-3xl md:text-5xl font-black text-white mb-6 tracking-tight">
+                        Ready to Start Your Next Project?
+                        </h2>
+                        
+                        <p className="text-slate-400 text-lg mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                        Partner with Gouna Company Limited for world-class industrial engineering, marine services, and construction solutions. Let's build the future together.
+                        </p>
+                        
+                        <Link to="/contact" className="inline-block bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-10 text-sm uppercase tracking-widest transition-all duration-300 shadow-xl hover:shadow-orange-500/40 hover:-translate-y-1">
+                        Get in Touch Today
+                        </Link>
+                    </motion.div>
                 </div>
-      </section>
+            </section>
         </div>
-    )
+    );
 }
